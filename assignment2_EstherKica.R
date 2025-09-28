@@ -1,5 +1,7 @@
 #### MINING DATA FROM DATABASES AND OTHER SOURCES ####
-
+#ESTHER KICA
+#B27293
+#M24B38/010
 #1. CONNECTING R TO A DATABASE MANAGEMENT SYSTEM:
 
 #calling out the neccassary libraries
@@ -95,5 +97,6 @@ for (i in 1:10) {
   }
 }
 desc_stats
+
 
 
