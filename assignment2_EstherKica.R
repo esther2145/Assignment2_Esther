@@ -98,5 +98,7 @@ for (i in 1:10) {
 }
 desc_stats
 
+#7. CLOSE CONNECTION
+dbDisconnect(con, shutdown = TRUE)
 
 
