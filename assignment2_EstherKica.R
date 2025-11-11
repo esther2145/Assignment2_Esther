@@ -47,7 +47,7 @@ for (i in seq_along(files)) {
       )
     },
     error = function(e) {
-      message("  ⚠️ DuckDB failed on ", basename(file), " — falling back to readr::read_csv()")
+      message(" DuckDB failed on ", basename(file), " — falling back to readr::read_csv()")
       
       # Use readr to load and then push into DuckDB
       df <- read_csv(file, show_col_types = FALSE)
@@ -100,5 +100,6 @@ desc_stats
 
 #7. CLOSE CONNECTION
 dbDisconnect(con, shutdown = TRUE)
+
 
 
